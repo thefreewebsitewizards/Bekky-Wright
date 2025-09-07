@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Bekky Wright</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --rich-black: #1a1a1a;
+            --deep-charcoal: #2c2c2c;
+            --deep-silver: #c9cdcf;
+            --gold: #FEA405;
+            --rich-gold: #d4af37;
+            --antique-gold: #b8860b;
+            --light-gold: #fff8dc;
+            --bronze: #cd7f32;
+            --copper: #b87333;
+            --rose-gold: #e8b4a0;
+            --platinum: #e5e4e2;
+            --champagne: #f7e7ce;
+            --warm-beige: #f5f1eb;
+            --soft-blush: #f4e6e1;
+            --electric-teal: #00b4a6;
+            --rich-emerald: #50c878;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--rich-black);
+            background-color: var(--warm-beige);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            line-height: 1.3;
+            letter-spacing: -0.02em;
+        }
+        
+        .bg-rich-black { background-color: var(--rich-black); }
+        .bg-gold { background-color: var(--gold); }
+        .bg-rich-gold { background-color: var(--rich-gold); }
+        .bg-antique-gold { background-color: var(--antique-gold); }
+        .bg-light-gold { background-color: var(--light-gold); }
+        .bg-bronze { background-color: var(--bronze); }
+        .bg-copper { background-color: var(--copper); }
+        .bg-rose-gold { background-color: var(--rose-gold); }
+        .bg-platinum { background-color: var(--platinum); }
+        .bg-champagne { background-color: var(--champagne); }
+        .bg-warm-beige { background-color: var(--warm-beige); }
+        .bg-soft-blush { background-color: var(--soft-blush); }
+        .bg-electric-teal { background-color: var(--electric-teal); }
+        .text-rich-black { color: var(--rich-black); }
+        .text-gold { color: var(--gold); }
+        .text-rich-gold { color: var(--rich-gold); }
+        .text-antique-gold { color: var(--antique-gold); }
+        .text-light-gold { color: var(--light-gold); }
+        .text-bronze { color: var(--bronze); }
+        .text-copper { color: var(--copper); }
+        .text-rose-gold { color: var(--rose-gold); }
+        .text-platinum { color: var(--platinum); }
+        .text-champagne { color: var(--champagne); }
+        .text-warm-beige { color: var(--warm-beige); }
+        .text-soft-blush { color: var(--soft-blush); }
+        .text-electric-teal { color: var(--electric-teal); }
+        .border-gold { border-color: var(--gold); }
+        .border-rich-gold { border-color: var(--rich-gold); }
+        .border-antique-gold { border-color: var(--antique-gold); }
+        .border-bronze { border-color: var(--bronze); }
+        .border-copper { border-color: var(--copper); }
+        .border-rose-gold { border-color: var(--rose-gold); }
+        .border-rich-black { border-color: var(--rich-black); }
+        .hover\:text-gold:hover { color: var(--gold); }
+        .hover\:text-rich-gold:hover { color: var(--rich-gold); }
+        .hover\:text-antique-gold:hover { color: var(--antique-gold); }
+        .hover\:text-bronze:hover { color: var(--bronze); }
+        .hover\:text-copper:hover { color: var(--copper); }
+        .hover\:text-rose-gold:hover { color: var(--rose-gold); }
+        .hover\:text-rich-black:hover { color: var(--rich-black); }
+        .hover\:text-warm-beige:hover { color: var(--warm-beige); }
+        .focus\:ring-gold:focus { --tw-ring-color: var(--gold); }
+        
+        .btn-primary {
+            background-color: var(--rich-black);
+            color: var(--warm-beige);
+            padding: 14px 32px;
+            border-radius: 0;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            border: 1px solid var(--rich-black);
+        }
+        
+        .btn-primary:hover {
+            background-color: #FEA405;
+            color: var(--rich-black);
+            border-color: #FEA405;
+            transform: translateY(-1px);
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--rich-black);
+            padding: 14px 32px;
+            border-radius: 0;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            border: 1px solid var(--rich-black);
+        }
+        
+        .btn-secondary:hover {
+            background: #FEA405;
+            color: var(--rich-black);
+            border-color: #FEA405;
+            transform: translateY(-1px);
+        }
+        
+        .nav-scrolled {
+            background-color: rgba(245, 241, 232, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .mobile-menu.active {
+            transform: translateX(0);
+        }
+        
+        .menu-backdrop {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(8px);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+            z-index: 40;
+        }
+        
+        .menu-backdrop.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .gallery-item {
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.02);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            transition: opacity 0.3s ease;
+        }
+        
+        .gallery-item img[data-src] {
+            opacity: 0;
+        }
+        
+        .gallery-item img.loaded {
+            opacity: 1;
+        }
+        
+        .loading-placeholder {
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+        }
+        
+        @keyframes loading {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+        
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+        }
+        
+        .lightbox-content {
+            position: relative;
+            margin: auto;
+            padding: 20px;
+            width: 90%;
+            max-width: 800px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        
+        .lightbox img {
+            width: 100%;
+            height: auto;
+        }
+        
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .close:hover {
+            color: #bbb;
+        }
+        
+        .portfolio-section {
+            transition: opacity 0.5s ease, transform 0.5s ease;
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .portfolio-section[style*="display: none"] {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+    </style>
+</head>
+<body class="bg-warm-beige">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-warm-beige">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-center py-6">
+                <a href="index.html" class="flex items-center">
+                    <h1 class="text-2xl text-rich-black">Bekky Wright</h1>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex space-x-4 lg:space-x-12">
+                    <a href="index.html" class="text-sm uppercase tracking-wider text-rich-black hover:text-gold transition-colors">Home</a>
+                <a href="about.html" class="text-sm uppercase tracking-wider text-rich-black hover:text-gold transition-colors">About</a>
+                <a href="portfolio.html" class="text-sm uppercase tracking-wider text-gold transition-colors">Portfolio</a>
+                <a href="services.html" class="text-sm uppercase tracking-wider text-rich-black hover:text-gold transition-colors">Services</a>
+                <a href="contact.html" class="text-sm uppercase tracking-wider text-rich-black hover:text-gold transition-colors">Contact</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="menu-toggle" class="md:hidden text-rich-black">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Backdrop -->
+    <div id="menu-backdrop" class="menu-backdrop md:hidden"></div>
+
+    <!-- Mobile Menu -->
+     <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 w-80 h-full bg-rich-black shadow-2xl md:hidden z-50">
+            <div class="px-4 py-6">
+                <button id="menu-close" class="float-right text-warm-beige">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+                <div class="clear-both mt-16 space-y-6">
+                    <a href="index.html" class="block text-center text-warm-beige hover:text-gold transition-colors text-lg uppercase tracking-wider py-2">Home</a>
+                <a href="about.html" class="block text-center text-warm-beige hover:text-gold transition-colors text-lg uppercase tracking-wider py-2">About</a>
+                <a href="portfolio.html" class="block text-center text-gold text-lg uppercase tracking-wider py-2">Portfolio</a>
+                <a href="services.html" class="block text-center text-warm-beige hover:text-gold transition-colors text-lg uppercase tracking-wider py-2">Services</a>
+                <a href="contact.html" class="block text-center text-warm-beige hover:text-gold transition-colors duration-300 text-lg uppercase tracking-wider py-2">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Portfolio Section -->
+    <section class="pt-32 pb-24 bg-warm-beige">
+        <div class="container mx-auto px-6">
+            <!-- Dynamic Content Section -->
+            <div class="text-center mb-20" id="dynamic-content">
+                <h1 class="text-4xl md:text-5xl font-light mb-6 text-rich-black" style="font-weight: 300;" id="dynamic-title">Work That Moves People</h1>
+                <p class="text-lg text-rich-black max-w-2xl mx-auto" style="line-height: 1.8;" id="dynamic-description">Here's a glimpse of what I do across dance, events, UGC, and modelling.</p>
+            </div>
+            
+            <!-- Portfolio Tabs -->
+            <div class="flex justify-center mb-16">
+                <div class="flex space-x-12">
+                    <button class="portfolio-tab active pb-2 text-sm uppercase tracking-wider border-b border-gold text-gold" data-category="all">All</button>
+            <button class="portfolio-tab pb-2 text-sm uppercase tracking-wider border-b border-transparent text-rich-black hover:text-gold transition-colors" data-category="dance">Creative Movement</button>
+            <button class="portfolio-tab pb-2 text-sm uppercase tracking-wider border-b border-transparent text-rich-black hover:text-gold transition-colors" data-category="events">Events</button>
+            <button class="portfolio-tab pb-2 text-sm uppercase tracking-wider border-b border-transparent text-rich-black hover:text-gold transition-colors" data-category="ugc">UGC & Content</button>
+            <button class="portfolio-tab pb-2 text-sm uppercase tracking-wider border-b border-transparent text-rich-black hover:text-gold transition-colors" data-category="modelling">Modelling & Media</button>
+                </div>
+            </div>
+            
+            <!-- Portfolio Sections -->
+            <div class="space-y-20 fade-in">
+                <!-- All Section -->
+                <div class="portfolio-section" data-category="all">
+                    <div class="gallery-grid">
+                        <div class="gallery-item" data-category="all">
+                            <img data-src="images/modeling3.heic" alt="Creative Portrait" class="loading-placeholder lazy-load">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Creative Movement Section -->
+                <div class="portfolio-section" data-category="dance">
+                    <div class="gallery-grid">
+                        <div class="gallery-item" data-category="dance">
+                            <video controls class="w-full h-full object-cover rounded-lg">
+                                <source src="images/movement1.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <div class="gallery-item" data-category="dance">
+                            <video controls class="w-full h-full object-cover rounded-lg">
+                                <source src="images/movement2.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <div class="gallery-item" data-category="dance">
+                            <video controls class="w-full h-full object-cover rounded-lg">
+                                <source src="images/movement3.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <div class="gallery-item" data-category="dance">
+                            <video controls class="w-full h-full object-cover rounded-lg">
+                                <source src="images/movement4.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Events Section -->
+                <div class="portfolio-section" data-category="events">
+                    <div class="gallery-grid">
+                        <div class="gallery-item" data-category="events">
+                            <img data-src="images/event1.JPG" alt="Event Coordination" class="loading-placeholder lazy-load">
+                        </div>
+                        <div class="gallery-item" data-category="events">
+                            <img data-src="images/event2.JPG" alt="Creative Direction" class="loading-placeholder lazy-load">
+                        </div>
+                        <div class="gallery-item" data-category="events">
+                            <img data-src="images/event3.JPG" alt="Community Event" class="loading-placeholder lazy-load">
+                        </div>
+                        <div class="gallery-item" data-category="events">
+                            <img data-src="images/event4.JPG" alt="Event Management" class="loading-placeholder lazy-load">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UGC & Content Section -->
+                <div class="portfolio-section" data-category="ugc">
+                    <div class="gallery-grid">
+                        <div class="gallery-item" data-category="ugc">
+                            <video controls class="w-full h-full object-cover rounded-lg">
+                                <source src="images/ugc1.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <div class="gallery-item" data-category="ugc">
+                            <video controls class="w-full h-full object-cover rounded-lg">
+                                <source src="images/ugc2.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <div class="gallery-item" data-category="ugc">
+                            <video controls class="w-full h-full object-cover rounded-lg">
+                                <source src="images/ugc3.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <div class="gallery-item" data-category="ugc">
+                            <video controls class="w-full h-full object-cover rounded-lg">
+                                <source src="images/ugc4.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <div class="gallery-item" data-category="ugc">
+                            <video controls class="w-full h-full object-cover rounded-lg">
+                                <source src="images/ugc5.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                        <div class="gallery-item" data-category="ugc">
+                            <video controls class="w-full h-full object-cover rounded-lg">
+                                <source src="images/ugc6.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modelling & Media Section -->
+                <div class="portfolio-section" data-category="modelling">
+                    <div class="gallery-grid">
+                        <div class="gallery-item" data-category="modelling">
+                            <img data-src="images/modeling1.JPG" alt="Commercial Shoot" class="loading-placeholder lazy-load">
+                        </div>
+                        <div class="gallery-item" data-category="modelling">
+                            <img data-src="images/modeling2.JPG" alt="Brand Campaign" class="loading-placeholder lazy-load">
+                        </div>
+                        <div class="gallery-item" data-category="modelling">
+                            <img data-src="images/modeling5.JPG" alt="Professional Photoshoot" class="loading-placeholder lazy-load">
+                        </div>
+                        <div class="gallery-item" data-category="modelling">
+                            <img data-src="images/modeling6.JPG" alt="Media Production" class="loading-placeholder lazy-load">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+       
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-rich-black text-warm-beige py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-2xl font-serif mb-4">Bekky Wright</h3>
+                    <p class="text-warm-beige/80">Bringing ideas and stories to life.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-medium mb-4">Navigation</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-warm-beige/80 hover:text-gold transition-colors">Home</a></li>
+                        <li><a href="about.html" class="text-warm-beige/80 hover:text-gold transition-colors">About</a></li>
+                        <li><a href="portfolio.html" class="text-warm-beige/80 hover:text-gold transition-colors">Portfolio</a></li>
+                        <li><a href="services.html" class="text-warm-beige/80 hover:text-gold transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="text-warm-beige/80 hover:text-gold transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-medium mb-4">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="https://instagram.com/bekkylee" class="text-warm-beige/80 hover:text-gold transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="https://tiktok.com/@bekkyleee" class="text-warm-beige/80 hover:text-gold transition-colors">
+                            <i class="fab fa-tiktok text-xl"></i>
+                        </a>
+                        <a href="mailto:bekkylee.carter@gmail.com" class="text-warm-beige/80 hover:text-gold transition-colors">
+                            <i class="fas fa-envelope text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-warm-beige/20 mt-8 pt-8 text-center">
+                <p class="text-warm-beige/60">&copy; 2024 Bekky Wright. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+        </div>
+    </div>
+
+    <script>
+        // Navigation scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('nav-scrolled');
+            } else {
+                navbar.classList.remove('nav-scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const menuClose = document.getElementById('menu-close');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuBackdrop = document.getElementById('menu-backdrop');
+
+        menuToggle.addEventListener('click', function() {
+            mobileMenu.classList.add('active');
+            menuBackdrop.classList.add('active');
+        });
+
+        menuClose.addEventListener('click', function() {
+            mobileMenu.classList.remove('active');
+            menuBackdrop.classList.remove('active');
+        });
+
+        // Close menu when clicking on backdrop
+        menuBackdrop.addEventListener('click', function() {
+            mobileMenu.classList.remove('active');
+            menuBackdrop.classList.remove('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                mobileMenu.classList.remove('active');
+                menuBackdrop.classList.remove('active');
+            });
+        });
+
+        // Portfolio tabs
+        const portfolioTabs = document.querySelectorAll('.portfolio-tab');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        const portfolioSections = document.querySelectorAll('.portfolio-section');
+        const dynamicTitle = document.getElementById('dynamic-title');
+        const dynamicDescription = document.getElementById('dynamic-description');
+
+        // Content for each tab
+        const tabContent = {
+            'all': {
+                title: 'Work That Moves People',
+                description: 'Here\'s a glimpse of what I do across dance, events, UGC, and modelling.'
+            },
+            'dance': {
+                title: 'Dance & Choreography',
+                description: '"From live performances to sports entertainment and creative direction, I bring energy, precision, and storytelling to every routine."'
+            },
+            'events': {
+                title: 'Events',
+                description: '"Creative concepts, seamless coordination, and memorable experiences — I specialise in turning visions into events that connect communities and leave lasting impressions."'
+            },
+            'ugc': {
+                title: 'UGC & Branded Content',
+                description: '"Authentic, high-quality content designed to engage audiences and showcase brands at their best. I create ads, campaigns, and social-first content that blends storytelling with results."'
+            },
+            'modelling': {
+                title: 'Modelling & Media',
+                description: '"From TVCs to photoshoots and campaigns, I work with brands to bring their vision to life in a way that feels authentic and impactful."'
+            }
+        };
+
+        portfolioTabs.forEach(tab => {
+            tab.addEventListener('click', function() {
+                const category = this.getAttribute('data-category');
+                
+                // Update active tab
+                portfolioTabs.forEach(t => {
+                    t.classList.remove('active', 'border-gold', 'text-gold');
+                    t.classList.add('border-transparent', 'text-rich-black');
+                });
+                this.classList.add('active', 'border-gold', 'text-gold');
+                this.classList.remove('border-transparent', 'text-rich-black');
+                
+                // Update dynamic content
+                if (tabContent[category]) {
+                    dynamicTitle.textContent = tabContent[category].title;
+                    dynamicDescription.textContent = tabContent[category].description;
+                }
+                
+                // Show/hide portfolio sections
+                portfolioSections.forEach(section => {
+                    if (category === 'all' || section.getAttribute('data-category') === category) {
+                        section.style.display = 'block';
+                    } else {
+                        section.style.display = 'none';
+                    }
+                });
+                
+                // Filter gallery items (for backward compatibility)
+                galleryItems.forEach(item => {
+                    if (category === 'all' || item.getAttribute('data-category') === category) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Lightbox functionality
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const closeBtn = document.querySelector('.close');
+
+        galleryItems.forEach(item => {
+            item.addEventListener('click', function() {
+                const img = this.querySelector('img');
+                lightboxImg.src = img.src;
+                lightboxImg.alt = img.alt;
+                lightbox.style.display = 'block';
+            });
+        });
+
+        closeBtn.addEventListener('click', function() {
+            lightbox.style.display = 'none';
+        });
+
+        lightbox.addEventListener('click', function(e) {
+            if (e.target === lightbox) {
+                lightbox.style.display = 'none';
+            }
+        });
+
+        // Fade in animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Lazy loading for images
+        const lazyImageObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const img = entry.target;
+                    const src = img.getAttribute('data-src');
+                    if (src) {
+                        img.src = src;
+                        img.classList.remove('loading-placeholder');
+                        img.classList.add('loaded');
+                        img.removeAttribute('data-src');
+                        lazyImageObserver.unobserve(img);
+                    }
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '50px'
+        });
+
+        // Observe all lazy-load images
+        document.querySelectorAll('.lazy-load').forEach(img => {
+            lazyImageObserver.observe(img);
+        });
+        
+        // Initialize portfolio sections - show all by default since 'All' tab is active
+        document.addEventListener('DOMContentLoaded', function() {
+            const allTab = document.querySelector('.portfolio-tab[data-category="all"]');
+            if (allTab && allTab.classList.contains('active')) {
+                // All sections should be visible when 'All' is active
+                portfolioSections.forEach(section => {
+                    section.style.display = 'block';
+                });
+            }
+        });
+    </script>
+</body>
+</html>

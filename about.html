@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Bekky Wright</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --rich-black: #1a1a1a;
+            --deep-charcoal: #2c2c2c;
+            --deep-silver: #c9cdcf;
+            --gold: #FEA405;
+            --rich-gold: #d4af37;
+            --antique-gold: #b8860b;
+            --light-gold: #fff8dc;
+            --bronze: #cd7f32;
+            --copper: #b87333;
+            --rose-gold: #e8b4a0;
+            --platinum: #e5e4e2;
+            --champagne: #f7e7ce;
+            --warm-beige: #f5f1eb;
+            --soft-blush: #f4e6e1;
+            --electric-teal: #00b4a6;
+            --rich-emerald: #50c878;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--rich-black);
+            background-color: var(--warm-beige);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            line-height: 1.3;
+            letter-spacing: -0.02em;
+        }
+        
+        .bg-rich-black { background-color: var(--rich-black); }
+        .bg-gold { background-color: var(--gold); }
+        .bg-rich-gold { background-color: var(--rich-gold); }
+        .bg-antique-gold { background-color: var(--antique-gold); }
+        .bg-light-gold { background-color: var(--light-gold); }
+        .bg-bronze { background-color: var(--bronze); }
+        .bg-copper { background-color: var(--copper); }
+        .bg-rose-gold { background-color: var(--rose-gold); }
+        .bg-platinum { background-color: var(--platinum); }
+        .bg-champagne { background-color: var(--champagne); }
+        .bg-warm-beige { background-color: var(--warm-beige); }
+        .bg-electric-teal { background-color: var(--electric-teal); }
+        .bg-soft-blush { background-color: var(--soft-blush); }
+        .text-rich-black { color: var(--rich-black); }
+        .text-gold { color: var(--gold); }
+        .text-rich-gold { color: var(--rich-gold); }
+        .text-antique-gold { color: var(--antique-gold); }
+        .text-light-gold { color: var(--light-gold); }
+        .text-bronze { color: var(--bronze); }
+        .text-copper { color: var(--copper); }
+        .text-rose-gold { color: var(--rose-gold); }
+        .text-platinum { color: var(--platinum); }
+        .text-champagne { color: var(--champagne); }
+        .text-warm-beige { color: var(--warm-beige); }
+        .text-electric-teal { color: var(--electric-teal); }
+        .text-soft-blush { color: var(--soft-blush); }
+        .border-gold { border-color: var(--gold); }
+        .border-rich-gold { border-color: var(--rich-gold); }
+        .border-antique-gold { border-color: var(--antique-gold); }
+        .border-bronze { border-color: var(--bronze); }
+        .border-copper { border-color: var(--copper); }
+        .border-rose-gold { border-color: var(--rose-gold); }
+        .border-rich-black { border-color: var(--rich-black); }
+        .hover\:text-gold:hover { color: var(--gold); }
+        .hover\:text-rich-gold:hover { color: var(--rich-gold); }
+        .hover\:text-antique-gold:hover { color: var(--antique-gold); }
+        .hover\:text-bronze:hover { color: var(--bronze); }
+        .hover\:text-copper:hover { color: var(--copper); }
+        .hover\:text-rose-gold:hover { color: var(--rose-gold); }
+        .hover\:text-rich-black:hover { color: var(--rich-black); }
+        .hover\:text-warm-beige:hover { color: var(--warm-beige); }
+        .focus\:ring-gold:focus { --tw-ring-color: var(--gold); }
+        
+        .btn-primary {
+            background-color: var(--rich-black);
+            color: var(--warm-beige);
+            padding: 14px 32px;
+            border-radius: 0;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            border: 1px solid var(--rich-black);
+        }
+        
+        .btn-primary:hover {
+            background-color: #FEA405;
+            color: var(--rich-black);
+            border-color: #FEA405;
+            transform: translateY(-1px);
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--rich-black);
+            padding: 14px 32px;
+            border-radius: 0;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            border: 1px solid var(--rich-black);
+        }
+        
+        .btn-secondary:hover {
+            background: #FEA405;
+            color: var(--rich-black);
+            border-color: #FEA405;
+            transform: translateY(-1px);
+        }
+        
+        .nav-scrolled {
+            background-color: rgba(245, 241, 232, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .mobile-menu.active {
+            transform: translateX(0);
+        }
+
+        .menu-backdrop {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(8px);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+            z-index: 40;
+        }
+
+        .menu-backdrop.active {
+            opacity: 1;
+            visibility: visible;
+        }
+    </style>
+</head>
+<body class="bg-warm-beige">
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-warm-beige">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-center py-6">
+                <a href="index.html" class="flex items-center">
+                    <h1 class="text-2xl text-rich-black">Bekky Wright</h1>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex space-x-4 lg:space-x-12">
+                    <a href="index.html" class="text-sm uppercase tracking-wider text-rich-black hover:text-gold transition-colors">Home</a>
+                <a href="about.html" class="text-sm font-sm uppercase tracking-wider text-gold transition-colors">About</a>
+                <a href="portfolio.html" class="text-sm uppercase tracking-wider text-deep-charcoal hover:text-gold transition-colors">Portfolio</a>
+                <a href="services.html" class="text-sm uppercase tracking-wider text-rich-black hover:text-gold transition-colors">Services</a>
+                <a href="contact.html" class="text-sm uppercase tracking-wider text-rich-black hover:text-gold transition-colors">Contact</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="menu-toggle" class="md:hidden text-rich-black">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Backdrop -->
+    <div id="menu-backdrop" class="menu-backdrop md:hidden"></div>
+
+    <!-- Mobile Menu -->
+     <div id="mobile-menu" class="mobile-menu fixed top-0 right-0 w-80 h-full bg-rich-black shadow-2xl md:hidden z-50">
+            <div class="px-4 py-6">
+                <button id="menu-close" class="float-right text-warm-beige">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+                <div class="clear-both mt-16 space-y-6">
+                    <a href="index.html" class="block text-center text-warm-beige hover:text-gold transition-colors text-lg font-medium uppercase tracking-wider py-2">Home</a>
+                <a href="about.html" class="block text-center text-gold text-lg font-medium uppercase tracking-wider py-2">About</a>
+                <a href="portfolio.html" class="block text-center text-warm-beige hover:text-gold transition-colors text-lg font-medium uppercase tracking-wider py-2">Portfolio</a>
+                <a href="services.html" class="block text-center text-warm-beige hover:text-gold transition-colors text-lg font-medium uppercase tracking-wider py-2">Services</a>
+                <a href="contact.html" class="block text-center text-warm-beige hover:text-gold transition-colors duration-300 text-lg font-medium uppercase tracking-wider py-2">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="pt-32 pb-24 bg-soft-blush">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div class="fade-in">
+                        <h1 class="text-4xl md:text-5xl font-light mb-8 text-rich-black" style="font-weight: 300;">Meet Bekky</h1>
+                        <p class="text-lg text-rich-black mb-8" style="line-height: 1.8;">I've always believed that movement is a universal language. My journey started as a professional dancer and choreographer, performing on stages and working alongside incredible teams. Over the years, my passion for performance evolved into something bigger — creating, producing, and bringing visions to life through events, brand collaborations, and storytelling on camera.</p>
+                        <p class="text-lg text-rich-black mb-8" style="line-height: 1.8;">Today, I work across four key areas: dance and choreography, events coordination, UGC and branded content, and modelling. Whether it's managing an event, choreographing a team, producing authentic content for a brand, or stepping into a campaign shoot, I bring the same values to every project — creativity, authenticity, and connection.</p>
+                        <p class="text-lg text-rich-black mb-12" style="line-height: 1.8;">I love working with people and brands who want to make an impact, and I thrive on turning ideas into something bold, polished, and memorable.</p>
+                        <div class="space-x-6">
+                            <a href="contact.html" class="btn-primary">Book Me</a>
+                            <a href="#" onclick="downloadMediaKit()" class="btn-secondary"><i class="fas fa-download mr-2"></i>Download CV/Media Kit</a>
+                        </div>
+                    </div>
+                    <div class="fade-in">
+                        <div class="relative overflow-hidden rounded-lg shadow-lg">
+                            <img src="images/about_pic.jpg" alt="Bekky Wright Professional Portrait" class="w-full h-96 md:h-[500px] object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-rich-black/30 to-transparent"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Footer -->
+    <footer class="bg-rich-black text-warm-beige py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-2xl font-serif mb-4">Bekky Wright</h3>
+                    <p class="text-warm-beige/80">Bringing ideas and stories to life.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-medium mb-4">Navigation</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-warm-beige/80 hover:text-gold transition-colors">Home</a></li>
+                        <li><a href="about.html" class="text-warm-beige/80 hover:text-gold transition-colors">About</a></li>
+                        <li><a href="portfolio.html" class="text-warm-beige/80 hover:text-gold transition-colors">Portfolio</a></li>
+                        <li><a href="services.html" class="text-warm-beige/80 hover:text-gold transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="text-warm-beige/80 hover:text-gold transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-medium mb-4">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="https://instagram.com/bekkylee" class="text-warm-beige/80 hover:text-gold transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="https://tiktok.com/@bekkyleee" class="text-warm-beige/80 hover:text-gold transition-colors">
+                            <i class="fab fa-tiktok text-xl"></i>
+                        </a>
+                        <a href="mailto:bekkylee.carter@gmail.com" class="text-warm-beige/80 hover:text-gold transition-colors">
+                            <i class="fas fa-envelope text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-warm-beige/20 mt-8 pt-8 text-center">
+                <p class="text-warm-beige/60">&copy; 2024 Bekky Wright. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('nav-scrolled');
+            } else {
+                navbar.classList.remove('nav-scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const menuClose = document.getElementById('menu-close');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuBackdrop = document.getElementById('menu-backdrop');
+
+        menuToggle.addEventListener('click', function() {
+            mobileMenu.classList.add('active');
+            menuBackdrop.classList.add('active');
+        });
+
+        menuClose.addEventListener('click', function() {
+            mobileMenu.classList.remove('active');
+            menuBackdrop.classList.remove('active');
+        });
+
+        // Close menu when clicking on backdrop
+        menuBackdrop.addEventListener('click', function() {
+            mobileMenu.classList.remove('active');
+            menuBackdrop.classList.remove('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                mobileMenu.classList.remove('active');
+                menuBackdrop.classList.remove('active');
+            });
+        });
+
+        // Fade in animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // Download Media Kit function
+        function downloadMediaKit() {
+            // Create a temporary link element
+            const link = document.createElement('a');
+            
+            // For now, we'll create a placeholder PDF with basic info
+            // In a real scenario, you would link to an actual PDF file
+            const pdfContent = `
+                Bekky Wright - Professional CV & Media Kit
+                
+                Professional Dancer, Choreographer & Content Creator
+                
+                Services:
+                • Dance & Choreography
+                • Events Coordination
+                • UGC & Branded Content
+                • Modelling
+                
+                Contact: info@bekkywright.com
+                
+                For full portfolio and media samples, visit: bekkywright.com
+            `;
+            
+            // Create a blob with the content
+            const blob = new Blob([pdfContent], { type: 'text/plain' });
+            const url = window.URL.createObjectURL(blob);
+            
+            // Set up the download
+            link.href = url;
+            link.download = 'Bekky-Wright-CV-MediaKit.txt';
+            
+            // Trigger the download
+            document.body.appendChild(link);
+            link.click();
+            
+            // Clean up
+            document.body.removeChild(link);
+            window.URL.revokeObjectURL(url);
+            
+            // Show a confirmation message
+            alert('CV/Media Kit downloaded! Please check your downloads folder.');
+        }
+    </script>
+</body>
+</html>
